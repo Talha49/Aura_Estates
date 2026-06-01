@@ -1,0 +1,32 @@
+import { Geist, Geist_Mono } from 'next/font/google'
+import { Analytics } from '@vercel/analytics/next'
+import './globals.css'
+
+const _geist = Geist({ subsets: ["latin"] });
+const _geistMono = Geist_Mono({ subsets: ["latin"] });
+
+export const metadata = {
+  title: 'Aura Estates | Immersive Luxury Properties',
+  description: 'Experience next-generation immersive 3D and AR luxury property tours with Aura Estates.',
+  generator: 'v0.app',
+  icons: {
+    icon: [
+      {
+        url: '/icon.svg',
+        type: 'image/svg+xml',
+      },
+    ],
+    apple: '/icon.svg',
+  },
+}
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en" className="bg-background">
+      <body className="font-sans antialiased bg-background text-foreground">
+        {children}
+        {process.env.NODE_ENV === 'production' && <Analytics />}
+      </body>
+    </html>
+  )
+}

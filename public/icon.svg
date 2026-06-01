@@ -1,0 +1,58 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Premium Metallic Gold Linear Gradient -->
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C07B" />
+      <stop offset="30%" stop-color="#C5A059" />
+      <stop offset="50%" stop-color="#FDF5E6" />
+      <stop offset="70%" stop-color="#AA7C11" />
+      <stop offset="100%" stop-color="#8A641A" />
+    </linearGradient>
+
+    <!-- Subtle Glow Shadow -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Outer Luxurious Concentric Circles -->
+  <!-- Outer Thin Ring -->
+  <circle cx="256" cy="256" r="230" stroke="url(#gold-grad)" stroke-width="2" stroke-opacity="0.4" stroke-dasharray="10 5" />
+  
+  <!-- Main Outer Ring -->
+  <circle cx="256" cy="256" r="216" stroke="url(#gold-grad)" stroke-width="6" filter="url(#glow)" />
+
+  <!-- Inner Architectural 'A' Monogram Structure -->
+  <!-- Outer A-Frame -->
+  <path d="M 150 400 L 256 120 L 362 400" 
+        stroke="url(#gold-grad)" 
+        stroke-width="12" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" />
+
+  <!-- Inner A-Frame / Archway representing 3D Perspective Portal -->
+  <path d="M 195 400 L 256 220 L 317 400" 
+        stroke="url(#gold-grad)" 
+        stroke-width="8" 
+        stroke-linecap="round" 
+        stroke-linejoin="round" 
+        stroke-opacity="0.8" />
+
+  <!-- Horizontal Beam (The Crossbar of 'A' & Modern Floor Level) -->
+  <path d="M 190 300 L 322 300" 
+        stroke="url(#gold-grad)" 
+        stroke-width="8" 
+        stroke-linecap="round" />
+
+  <path d="M 223 340 L 289 340" 
+        stroke="url(#gold-grad)" 
+        stroke-width="5" 
+        stroke-linecap="round" 
+        stroke-opacity="0.6" />
+
+  <!-- Floating Diamond / Star at the Apex representing Premium Quality -->
+  <path d="M 256 160 L 270 178 L 256 196 L 242 178 Z" 
+        fill="url(#gold-grad)" 
+        filter="url(#glow)" />
+</svg>
